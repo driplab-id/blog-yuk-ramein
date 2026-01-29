@@ -1,5 +1,5 @@
 ---
-title: Live Shopping: Tren Baru yang Ubah Cara Jualan Online di Indonesia
+title: "Live Shopping: Tren Baru yang Ubah Cara Jualan Online di Indonesia"
 date: 2024-01-10
 description: Dari TikTok Shop hingga Shopee Live, live shopping sedang booming. Bagaimana cara Anda memanfaatkannya untuk webinar bisnis?
 tags:

@@ -7,23 +7,46 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   title: "YukRame.in Blog",
-  description: "yukrame.in best resources to optimize",
+  description: "Platform Watch Party Viral - Tips & Strategi Webinar yang Efektif",
   themeConfig: {
     sidebar: [
       {
-        text: 'Blog Posts',
+        text: 'Webinar Marketing',
         items: [
           {
-            text: 'Getting Started with VitePress',
-            link: '/posts/getting-started-vitepress'
+            text: 'Cara Meningkatkan Peserta Webinar 300% dengan Sistem Referral',
+            link: '/posts/cara-meningkatkan-peserta-webinar-referral'
           },
           {
-            text: 'Tailwind CSS Integration Guide',
-            link: '/posts/tailwind-css-integration'
-          },
+            text: '7 Tips Bikin Webinar yang Engage dan Viral Tanpa Iklan Berbayar',
+            link: '/posts/tips-webinar-engage-viral-tanpa-iklan'
+          }
+        ]
+      },
+      {
+        text: 'Live Shopping',
+        items: [
           {
-            text: 'Modern Web Design Principles',
-            link: '/posts/modern-web-design'
+            text: 'Live Shopping: Tren Baru yang Ubah Cara Jualan Online di Indonesia',
+            link: '/posts/live-shopping-trend-indonesia'
+          }
+        ]
+      },
+      {
+        text: 'Teknologi & Tools',
+        items: [
+          {
+            text: 'Cara Menggunakan AI Landing Page Builder untuk Webinar dalam 10 Menit',
+            link: '/posts/ai-landing-page-builder-webinar'
+          }
+        ]
+      },
+      {
+        text: 'Lead Generation',
+        items: [
+          {
+            text: '5 Alasan Data Peserta Webinar Adalah Aset Berharga Bisnis Anda',
+            link: '/posts/data-peserta-aset-berharga-bisnis'
           }
         ]
       }
